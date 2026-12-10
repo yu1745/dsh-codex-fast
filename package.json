@@ -1,13 +1,13 @@
 {
   "name": "@yu1745/dsh-codex-fast",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Per-conversation Codex speed settings in the DSH model selector",
   "type": "module",
   "license": "MIT",
   "author": "yu1745",
   "engines": {
     "node": ">=22",
-    "dsh": "^0.2.2-rc.3"
+    "dsh": "^0.2.3-alpha.4"
   },
   "exports": {
     ".": "./index.js",
@@ -40,7 +40,8 @@
     }
   },
   "dependencies": {
-    "@deepseek-ai/dsh-typert-protocol": "0.2.2-rc.3",
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-typert-protocol": "0.2.3-alpha.4",
     "zod": "4.6.6"
   },
   "devDependencies": {
